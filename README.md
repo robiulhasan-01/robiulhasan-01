@@ -152,7 +152,6 @@ const rayhan = {
 ---
 
 ---
-
 ## 🚀 Featured Projects
 
 <p align="center">
@@ -267,6 +266,8 @@ A thrift fashion brand and digital commerce project.
 </table>
 
 </div>
+
+---
 
 ---
 
