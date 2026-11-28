@@ -59,39 +59,97 @@ const rayhan = {
 
 ---
 
-## 🧰 Tech Stack & Technologies
+## 🧩 Tech Stack & Development Environment
 
 <div align="center">
 
-### 🎨 Frontend Development
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs&theme=dark" />
+<h3 align="center">💻 Frontend Development</h3>
 
-### ⚙️ Backend Development
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs&theme=dark&perline=3" />
+</div>
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&theme=dark" />
+<p align="center">
+<sub>Building responsive interfaces and modern web experiences.</sub>
+</p>
 
-### 🗄️ Database & Storage
+</td>
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
+<h3 align="center">⚙️ Backend Development</h3>
 
-### 🛠️ Development Tools
+<div align="center">
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&theme=dark&perline=3" />
+</div>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vite,postman&theme=dark" />
+<p align="center">
+<sub>Exploring server-side development and application logic.</sub>
+</p>
 
-### 🤖 AI & Creative Tools
+</td>
+</tr>
 
-<img src="https://img.shields.io/badge/AI%20Tools-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering-0F172A?style=for-the-badge&logo=probot&logoColor=38BDF8" />
-<img src="https://img.shields.io/badge/Vibe%20Coding-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" />
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🗄️ Database & Storage</h3>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark&perline=3" />
+</div>
+
+<p align="center">
+<sub>Working with relational databases and data management.</sub>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🛠️ Development Tools</h3>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vite,postman&theme=dark&perline=3" />
+</div>
+
+<p align="center">
+<sub>Tools for coding, version control and development workflows.</sub>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">🤖 AI & Modern Development</h3>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/AI%20Tools-0B1F35?style=for-the-badge&logo=openai&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-0B1F35?style=for-the-badge&logo=probot&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Vibe%20Coding-0B1F35?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" />
 
 </div>
 
----
+<p align="center">
+<sub>Exploring AI-assisted coding and modern development workflows.</sub>
+</p>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 <p align="center">
-  <i>Always exploring new technologies and improving my development workflow.</i>
+  <i>Constantly learning, experimenting and building with modern technologies.</i>
 </p>
+
+---
 
 ---
 
