@@ -59,24 +59,38 @@ const rayhan = {
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🧰 Tech Stack & Technologies
 
-### Frontend Development
+<div align="center">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs&theme=dark" />
-</p>
+### 🎨 Frontend Development
 
-### Backend Development & Database
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs&theme=dark" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,nodejs&theme=dark" />
-</p>
+### ⚙️ Backend Development
 
-### Development Tools
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&theme=dark" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vite&theme=dark" />
+### 🗄️ Database & Storage
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
+
+### 🛠️ Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vite,postman&theme=dark" />
+
+### 🤖 AI & Creative Tools
+
+<img src="https://img.shields.io/badge/AI%20Tools-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-0F172A?style=for-the-badge&logo=probot&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Vibe%20Coding-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" />
+
+</div>
+
+---
+
+<p align="center">
+  <i>Always exploring new technologies and improving my development workflow.</i>
 </p>
 
 ---
