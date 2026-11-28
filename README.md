@@ -155,97 +155,118 @@ const rayhan = {
 
 ## 🚀 Featured Projects
 
-Some of my development projects and ongoing builds.
+<p align="center">
+  <sub>A collection of applications, experiments and digital products I'm building.</sub>
+</p>
+
+<div align="center">
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🖼️ ImageHarvest
+<h3>01. 🖼️ ImageHarvest</h3>
 
-A web application for discovering images across websites and downloading them in their original resolution.
+<img src="https://img.shields.io/badge/WEB%20APPLICATION-0B4F71?style=flat-square" />
 
-**Tech & Focus:**
-- Web Crawling
-- Node.js
-- React
-- Image Processing
-- ZIP Export
+A web application designed to discover images across websites and download them in their original resolution.
 
-</td>
-<td width="50%" valign="top">
+**Technology & Focus**
 
-### 🛒 Webs Kids
+`React` `Node.js` `Playwright` `ZIP Export`
 
-A Bangladesh-focused single-vendor e-commerce web application.
-
-**Tech & Focus:**
-- React.js
-- Tailwind CSS
-- PHP Laravel
-- MySQL
-- E-commerce
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 AdGenius AI
-
-An AI-powered SaaS application concept focused on advertising and creative workflows.
-
-**Tech & Focus:**
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- AI Integration
+**Key Features**
+- Website image discovery
+- Original-resolution downloads
+- ZIP archive export
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 Excellence Academy
+<h3>02. 🛒 Webs Kids</h3>
 
-An educational digital platform and web development project.
+<img src="https://img.shields.io/badge/E--COMMERCE-0B4F71?style=flat-square" />
 
-**Focus:**
-- Web Development
-- Responsive UI
-- Educational Technology
-- Digital Experience
+A Bangladesh-focused single-vendor e-commerce application designed for a smooth shopping experience.
+
+**Technology & Focus**
+
+`React` `Tailwind CSS` `Laravel` `MySQL`
+
+**Key Features**
+- Product management
+- Shopping experience
+- Bangladesh delivery system
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 PlayCity
+<h3>03. 🤖 AdGenius AI</h3>
 
-A digital project connected to an indoor playground and food court brand.
+<img src="https://img.shields.io/badge/AI%20SAAS-0B4F71?style=flat-square" />
 
-**Focus:**
-- Web & Digital Experience
-- Creative Development
-- UI Design
+An AI-powered SaaS concept focused on advertising and creative workflows.
+
+**Technology & Focus**
+
+`Next.js` `React` `TypeScript` `Tailwind CSS`
+
+**Key Focus**
+- AI-powered workflows
+- Modern SaaS interface
+- Creative productivity
 
 </td>
 <td width="50%" valign="top">
 
-### 👕 SEANAL
+<h3>04. 🎓 Excellence Academy</h3>
 
-A thrift fashion brand's digital commerce project.
+<img src="https://img.shields.io/badge/EDUCATION-0B4F71?style=flat-square" />
 
-**Focus:**
-- E-commerce
-- Web Design
-- Digital Branding
+An educational brand and digital platform project focused on online learning experiences.
+
+**Focus**
+- Educational web experience
+- Responsive interface
+- Digital platform development
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>05. 🎮 PlayCity</h3>
+
+<img src="https://img.shields.io/badge/WEB%20%26%20DIGITAL-0B4F71?style=flat-square" />
+
+A digital project associated with an indoor playground and food court brand.
+
+**Focus**
+- Digital experiences
+- Web presence
+- Interactive content
+
+</td>
+<td width="50%" valign="top">
+
+<h3>06. 👕 SEANAL</h3>
+
+<img src="https://img.shields.io/badge/E--COMMERCE-0B4F71?style=flat-square" />
+
+A thrift fashion brand and digital commerce project.
+
+**Focus**
+- E-commerce experience
+- Product presentation
+- Digital storefront
 
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
