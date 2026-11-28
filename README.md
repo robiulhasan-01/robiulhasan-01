@@ -1,175 +1,168 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:0C4A6E,100:0284C7&height=220&section=header&text=Robiul%20Hasan%20Rayhan&fontSize=42&fontColor=FFFFFF&fontAlignY=45&desc=ASPIRING%20FULL-STACK%20DEVELOPER&descSize=16&descAlignY=65&descColor=BAE6FD" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:082F49,100:0369A1&height=190&section=header&text=ROBIUL%20HASAN%20RAYHAN&fontSize=36&fontColor=FFFFFF&fontAlignY=42&desc=ASPIRING%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=65&descColor=7DD3FC" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Learning+Full-Stack+Development;Exploring+AI+%26+Modern+Technologies;Turning+Ideas+Into+Digital+Products" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Learning+%26+Growing+Every+Day;Exploring+AI-Powered+Development;Turning+Ideas+Into+Reality" alt="Typing Animation"/>
 
 <br/>
 
 <a href="https://github.com/robiulhasan-01">
-  <img src="https://img.shields.io/badge/GitHub-Profile-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+<img src="https://komarev.com/ghpvc/?username=robiulhasan-01&style=flat-square&color=0284C7&label=PROFILE+VIEWS" />
 </a>
-<a href="https://www.linkedin.com/in/robiulhasan01">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+
+<a href="https://github.com/robiulhasan-01?tab=followers">
+<img src="https://img.shields.io/github/followers/robiulhasan-01?style=flat-square&color=0284C7&label=FOLLOWERS" />
 </a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `01 / ABOUT ME`
 
-Hi! I'm **Robiul Hasan Rayhan**, an aspiring Full-Stack Developer from Bangladesh 🇧🇩.
+```yaml
+name: MD Robiul Hasan Rayhan
+username: robiulhasan-01
+location: Bangladesh 🇧🇩
+role: Aspiring Full-Stack Developer
 
-I'm passionate about building modern, functional, and user-friendly web applications. I enjoy exploring new technologies, solving problems, and turning ideas into real-world digital products.
+focus:
+  - Frontend Development
+  - Backend Development
+  - Full-Stack Applications
+  - AI-Powered Development
 
-- 🌱 Currently learning **JavaScript, React.js & Full-Stack Development**
-- 💻 Interested in **Frontend & Backend Development**
-- ⚙️ Exploring **PHP, Laravel & MySQL**
-- 🤖 Interested in **AI-powered applications and Vibe Coding**
-- 🚀 Building practical projects to improve my development skills
-- 🎯 Goal: Become a skilled Full-Stack Developer
+currently_learning:
+  - JavaScript
+  - React.js
+  - Tailwind CSS
+  - PHP & Laravel
+  - MySQL
 
-```javascript
-const rayhan = {
-    name: "Robiul Hasan Rayhan",
-    username: "robiulhasan-01",
-    location: "Bangladesh 🇧🇩",
-    role: "Aspiring Full-Stack Developer",
+interests:
+  - Software Development
+  - Modern Web Technologies
+  - Building Real-World Projects
 
-    interests: [
-        "Web Development",
-        "Software Development",
-        "AI-powered Applications",
-        "Problem Solving"
-    ],
-
-    currentlyLearning: [
-        "JavaScript",
-        "React.js",
-        "Tailwind CSS",
-        "PHP",
-        "Laravel",
-        "MySQL"
-    ],
-
-    mindset: "Learn. Build. Improve. Repeat."
-};
+philosophy: "Learn. Build. Improve. Repeat."
 ```
 
----
+I'm an aspiring developer passionate about building modern, responsive, and functional web applications.
 
-## 🛠️ Tech Stack & Tools
+I enjoy exploring technologies, experimenting with new ideas, and transforming concepts into practical digital solutions.
 
-### Frontend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nextjs&theme=dark" />
-</p>
-
-### Backend Development & Database
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,nodejs&theme=dark" />
-</p>
-
-### Development Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vite&theme=dark" />
-</p>
+- 🌱 Continuously learning and improving my development skills.
+- 💻 Interested in both frontend and backend development.
+- 🤖 Exploring AI tools and AI-assisted development workflows.
+- 🚀 Focused on building practical, real-world applications.
 
 ---
 
-## 🚀 Featured Projects
+## `02 / TECHNOLOGIES & TOOLS`
 
-Some of my development projects and ongoing builds.
+**Frontend Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" />
+</p>
+
+**Backend & Database**
+
+<p>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark" />
+</p>
+
+**Development Environment**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vite&theme=dark" />
+</p>
+
+---
+
+## `03 / SELECTED PROJECTS`
+
+Projects I've worked on, explored, or am developing.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🖼️ ImageHarvest
+<h3>01. ImageHarvest</h3>
 
-A web application for discovering images across websites and downloading them in their original resolution.
+A web application for discovering and downloading images from websites.
 
-**Tech & Focus:**
-- Web Crawling
-- Node.js
-- React
-- Image Processing
-- ZIP Export
+**Core Focus**
+- Website crawling
+- Image discovery
+- Original-resolution downloads
+- ZIP archive generation
 
 </td>
 <td width="50%" valign="top">
 
-### 🛒 Webs Kids
+<h3>02. Webs Kids</h3>
 
 A Bangladesh-focused single-vendor e-commerce web application.
 
-**Tech & Focus:**
-- React.js
-- Tailwind CSS
-- PHP Laravel
-- MySQL
-- E-commerce
+**Core Focus**
+- Responsive storefront
+- Product management
+- Checkout workflow
+- Laravel backend
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AdGenius AI
+<h3>03. AdGenius AI</h3>
 
-An AI-powered SaaS application concept focused on advertising and creative workflows.
+An AI-powered SaaS application concept for advertising and creative workflows.
 
-**Tech & Focus:**
+**Core Focus**
 - Next.js
 - React
 - TypeScript
-- Tailwind CSS
-- AI Integration
+- AI-powered features
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 Excellence Academy
+<h3>04. Excellence Academy</h3>
 
-An educational digital platform and web development project.
+A digital education platform and web development project.
 
-**Focus:**
-- Web Development
-- Responsive UI
-- Educational Technology
-- Digital Experience
+**Core Focus**
+- Educational technology
+- Web development
+- Responsive interfaces
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 PlayCity
+<h3>05. PlayCity</h3>
 
-A digital project connected to an indoor playground and food court brand.
+A digital experience project associated with an indoor playground and food court brand.
 
-**Focus:**
-- Web & Digital Experience
-- Creative Development
-- UI Design
+**Core Focus**
+- Digital experiences
+- Web technologies
+- Creative development
 
 </td>
 <td width="50%" valign="top">
 
-### 👕 SEANAL
+<h3>06. SEANAL</h3>
 
 A thrift fashion brand's digital commerce project.
 
-**Focus:**
+**Core Focus**
 - E-commerce
-- Web Design
-- Digital Branding
+- Web interfaces
+- Digital product experience
 
 </td>
 </tr>
@@ -177,53 +170,51 @@ A thrift fashion brand's digital commerce project.
 
 ---
 
-## 📊 GitHub Analytics
+## `04 / GITHUB OVERVIEW`
 
 <div align="center">
 
 <a href="https://github.com/robiulhasan-01">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=robiulhasan-01&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=robiulhasan-01&show_icons=true&hide_border=true&bg_color=071525&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&rank_icon=github" />
 </a>
 
 <a href="https://github.com/robiulhasan-01">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=robiulhasan-01&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=robiulhasan-01&layout=compact&hide_border=true&bg_color=071525&title_color=38BDF8&text_color=CBD5E1" />
 </a>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=robiulhasan-01&theme=transparent&hide_border=true&background=020617&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" />
+<img width="75%" src="https://streak-stats.demolab.com?user=robiulhasan-01&hide_border=true&background=071525&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## `05 / CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=robiulhasan-01&bg_color=020617&color=CBD5E1&line=0EA5E9&point=38BDF8&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=robiulhasan-01&bg_color=071525&color=CBD5E1&line=0EA5E9&point=38BDF8&area=true&hide_border=true&custom_title=Development%20Activity" />
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in learning, sharing ideas, and connecting with fellow developers.
+## `06 / CONNECT WITH ME`
 
 <div align="center">
 
+<a href="https://www.linkedin.com/in/robiulhasan01">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 <a href="https://www.facebook.com/robiulhasan02">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+<img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
 </a>
 <a href="https://www.instagram.com/aimless_robiul_/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/robiulhasan01">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 <a href="https://github.com/robiulhasan-01">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -232,10 +223,10 @@ I'm always interested in learning, sharing ideas, and connecting with fellow dev
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+### Thanks for stopping by! 💙
 
-**Building today. Improving tomorrow.**
+*Building today. Improving tomorrow.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0C4A6E,100:020617&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:082F49,100:020617&height=110&section=footer"/>
 
 </div>
